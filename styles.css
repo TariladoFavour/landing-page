@@ -184,5 +184,58 @@ margin: 0 auto;
  .footer-text {
     margin: 0 ;
  }
+ @media (max-width: 768px) {
+  .header {
+    padding: 24px 0 48px;
+  }
+
+  .header-bold {
+    font-size: 32px;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .container {
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 48px;
+  }
+
+  .hero,
+  .img-box {
+    flex: none;
+    width: 100%;
+  }
+
+  .box-container {
+    flex-wrap: wrap;
+  }
+
+  .card {
+    width: calc(50% - 12px);
+  }
+
+  .empty-box {
+    width: 100%;
+  }
+
+  .quote-text {
+    font-size: 24px;
+  }
+
+  .cta-box {
+    grid-template-columns: 1fr;
+    padding: 32px 24px;
+  }
+
+  .cta button {
+    grid-column: 1;
+    grid-row: auto;
+    justify-self: start;
+  }
+}
 
 
